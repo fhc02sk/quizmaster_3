@@ -14,6 +14,8 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 | `ISSUES.md` | Aufgaben für die Weiterentwicklung |
 | `build.gradle` | Build-Konfiguration für Gradle |
 
+some change in abount
+
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
